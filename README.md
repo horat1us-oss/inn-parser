@@ -3,7 +3,8 @@
 [![Latest Stable Version](https://poser.pugx.org/horat1us/inn-parser/version)](https://packagist.org/packages/horat1us/inn-parser)
 [![Total Downloads](https://poser.pugx.org/horat1us/inn-parser/downloads)](https://packagist.org/packages/horat1us/inn-parser)
 [![Test & Lint](https://github.com/horat1us-oss/inn-parser/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/inn-parser/actions/workflows/php.yml)
-[![codecov](https://codecov.io/gh/horat1us/inn-parser/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us/inn-parser)
+[![codecov](https://codecov.io/gh/horat1us-oss/inn-parser/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/inn-parser)
+[![License](https://poser.pugx.org/horat1us/inn-parser/license)](https://packagist.org/packages/horat1us/inn-parser)
 
 Simple parser that allows to decode ukranian tax reference number information
 

@@ -38,19 +38,19 @@ class Parser
             6,
             10,
             5,
-            7
+            7,
         ];
 
         for ($i = 0, $controlSum = 0; $i < count($multipliers); $i++) {
             $controlSum += $split[$i] * $multipliers[$i];
         }
 
-        $control = (int)($controlSum - (11 * (int)($controlSum / 11)));
+        $control = (int) ($controlSum - (11 * (int) ($controlSum / 11)));
         if ($control === 10) {
             $control = 0;
         }
 
-        return $control == (int)$split[9];
+        return $control == (int) $split[9];
     }
 
     public function birthDate(): \DateTime
@@ -67,10 +67,10 @@ class Parser
 
     public static function maximalValue(int $age = 18, $padStr = '9'): int
     {
-        return (int)str_pad(
+        return (int) str_pad(
             date_create("- {$age} years")->diff(date_create(static::START_DATE))->format('%a'),
             10,
-            $padStr
+            $padStr,
         );
     }
 
