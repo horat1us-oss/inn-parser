@@ -63,9 +63,9 @@ class ParserTest extends TestCase
     public function testMaximalValue(): void
     {
         $minValue = Inn\Parser::minimalValue();
-        $this->assertMatchesRegularExpression('/0{5,}$/', (string)$minValue);
+        $this->assertMatchesRegularExpression('/0{5,}$/', (string) $minValue);
         $maxValue = Inn\Parser::maximalValue();
-        $this->assertMatchesRegularExpression('/9{5,}$/', (string)$maxValue);
+        $this->assertMatchesRegularExpression('/9{5,}$/', (string) $maxValue);
         $this->assertLessThan($maxValue, $minValue);
     }
 }

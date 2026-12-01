@@ -19,7 +19,7 @@ class InfoTest extends TestCase
             [Inn\Gender::FEMALE, new \DateTimeImmutable('01/01/2000 + 10 days'), false,],
             [
                 'invalid', new \DateTimeImmutable('01/01/2000 + 10 days'), true,
-                new \InvalidArgumentException('Gender must be male or female')
+                new \InvalidArgumentException('Gender must be male or female'),
             ],
         ];
     }
