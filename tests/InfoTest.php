@@ -4,15 +4,15 @@ declare(strict_types=1);
 
 namespace Horat1us\Inn\Tests;
 
+use PHPUnit\Framework\Attributes\CoversClass;
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Horat1us\Inn;
 
-/**
- * @coversDefaultClass \Horat1us\Inn\Info
- */
+#[CoversClass(Inn\Info::class)]
 class InfoTest extends TestCase
 {
-    public function innDataProvider(): array
+    public static function innDataProvider(): array
     {
         return [
             [Inn\Gender::MALE, new \DateTimeImmutable('01/01/1900 + 10 days'), true,],
@@ -24,10 +24,8 @@ class InfoTest extends TestCase
         ];
     }
 
-    /**
-     * @dataProvider innDataProvider
-     */
-    public function testConstructor(string $g, \DateTimeInterface $bd, bool $valid, \Exception $e = null): void
+    #[DataProvider('innDataProvider')]
+    public function testConstructor(string $g, \DateTimeInterface $bd, bool $valid, ?\Exception $e = null): void
     {
         if (!is_null($e)) {
             $this->expectExceptionObject($e);

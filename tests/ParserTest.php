@@ -2,14 +2,15 @@
 
 namespace Horat1us\Inn\Tests;
 
+use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
 use Horat1us\Inn;
 
 /**
  * Class ParserTest
  * @package Horat1us\Inn\Tests
- * @coversDefaultClass \Horat1us\Inn\Parser
  */
+#[CoversClass(Inn\Parser::class)]
 class ParserTest extends TestCase
 {
     /** @var Inn\Parser */
