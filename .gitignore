@@ -3,3 +3,4 @@
 .DS_Store
 coverage.xml
 .php-cs-fixer.cache
+/composer.lock
